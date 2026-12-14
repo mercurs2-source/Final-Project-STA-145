@@ -1,0 +1,5 @@
+Table 1: Descriptive Statistics,,,,,
+,Mean,SD,Min,Max,Description
+Wildfires,1299.78,1457.569,23,8316,Count of Wildfires in the State
+Acres_burned,122837.98,24109.3,75,1100000,Acres burned per damage in millions
+n = 50,,,,,
