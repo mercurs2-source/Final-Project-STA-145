@@ -1,5 +1,5 @@
 Introduction: 
-This is my Final Repository Draft for my final project for STA 145. It was about the correlation between the amount of wildfires per state and also the amount of acres burned per state in millions Here is the summary of my data and my operalization. 
+This is my Final Repository Draft for my final project for STA 145. It was about the correlation between the amount of wildfires per state and also the amount of acres burned per state in acres. Here is the summary of my data and my operalization. 
 
 Instructions: 
 To access and utilize the script, open the "mercurs2_final_project.R" file. This contains the code for the project that finalized my data.
